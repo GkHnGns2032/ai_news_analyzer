@@ -1,0 +1,212 @@
+{
+  "main": {
+    "id": "5583b7944812e546",
+    "type": "split",
+    "children": [
+      {
+        "id": "ad19de73e75eb297",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9849757a07c4e5f3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "wiki/claude-projects.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "claude-projects"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8a80b322932c9f77",
+    "type": "split",
+    "children": [
+      {
+        "id": "d0de812a11fcc82b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f81be35e55083f1f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Dosya Gezgini"
+            }
+          },
+          {
+            "id": "42bc3b6da3ebed93",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Ara"
+            }
+          },
+          {
+            "id": "f01581f36335188a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Yer İmleri"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2c65fa107c3a5e3f",
+    "type": "split",
+    "children": [
+      {
+        "id": "7b62e1a209ff1985",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f94b74f5d7fa3d53",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "wiki/claude-projects.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "claude-projects için geri bağlantılar"
+            }
+          },
+          {
+            "id": "7de7d75347d5bedf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "wiki/claude-projects.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "claude-projects'dan giden bağlantılar"
+            }
+          },
+          {
+            "id": "631326b5a833dc06",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiketler"
+            }
+          },
+          {
+            "id": "2be156f13f6a5dad",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Tüm özellikler"
+            }
+          },
+          {
+            "id": "0d9fdc2355b3bc0b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "wiki/claude-projects.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "claude-projects ana hatları"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Hızlı geçişi aç": false,
+      "graph:Grafik görünümünü aç": false,
+      "canvas:Yeni tuval oluşturun": false,
+      "daily-notes:Bugünün Notunu Aç": false,
+      "templates:Şablon ekle": false,
+      "command-palette:Komut paletini aç": false,
+      "bases:Yeni taban oluştur": false
+    }
+  },
+  "active": "9849757a07c4e5f3",
+  "lastOpenFiles": [
+    "bağlantı oluştur.md",
+    "wiki/faz-2-onizleme.md",
+    "wiki/log.md",
+    "wiki/analiz-cercevesi.md",
+    "wiki/ai-news-analyzer.md",
+    "wiki/faz-1-temel-altyapi.md",
+    "wiki/index.md",
+    "wiki/index.md.tmp.56304.1776106842692",
+    "wiki/arac-ekosistemi.md",
+    "wiki/youtube-takip-listesi.md",
+    "wiki/notebooklm.md",
+    "wiki/gmail-connector.md",
+    "wiki/google-apps-script.md",
+    "wiki/gemini-gems.md",
+    "wiki/claude-projects.md",
+    "wiki/kullanici-profili.md",
+    "raw/FAZ-1 _ozet_.pdf",
+    "raw/SKILL.md",
+    "CLAUDE.md",
+    "wiki",
+    "templates",
+    "raw",
+    "Hoş geldiniz.md"
+  ]
+}
